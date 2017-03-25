@@ -1,13 +1,13 @@
 Fixtures are sample data loaded into the database for testing or developpement purpose. To generate fixtures in the database, run this in the commandline:
 
-```
+```bash
 node cli/fixtures.js
 ```
 
 In `flux2-server`, fixtures are generated from `api/models` files. To specify thoses fixtures, there is a attribut `fixtures` in each models. This attribut contain an `Object` with two different type of elements. Keys of this object will be used to print if a creation is successful or not.
 
 
-```
+```javascript
 fixtures: {
     // You can put directly attributes of the fixture elements
     bar1: {
