@@ -310,31 +310,3 @@ a bit the API and break our code.
 We choosed to keep this solution because the *risky* code is small and not so
 hard to understand. So if for future upgrades, websocket requests are not executed
 anymore, you can take a look at `lib/FluxWebSocket:injectHttpRequest()`.
-
-
-
-
-
-
-
-
-
-TODO
-----
-
-* Gerer les demandes de deconnexion
-* Gerer les events de deconnexion
-* Gerer les timeout de deconnexion
-* Gerer les alertes auto de deconnexion (par user et plus par team)
-* Gerer les alertes auto des bouteilles et des barrels par hook
-* Gerer l'historique des alertes et des barrels par hook (actuellement ils sont pas maj)
-* Move database configuration to conf file
-* clean old stuff (conf files)
-* Configure cors
-
-A régler pendant la maj du client
----------------------------------
-* Faire un client propre
-* L'envoi d'image bug al première fois
-* QUand on envoi alors qu'on a pas seelcionné de channel ça part dans le void coté admin, y'a des bugs de channel par défaut
-* Faire un nouveau system de notifications full coté serveur ? En tout cas faut remettre en place les notifs firebase
