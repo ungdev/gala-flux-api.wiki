@@ -34,11 +34,11 @@ stable and expected. Moving to SQL mean we can more easily use relations feature
 like cascading delete in relations.
 Furthermore, future administrator of this project may less know about mongo than us,
 and mysql is way more easy to inspect and fix because most of people already played
-with a phpmyadmin, but not with mongo-express and mongo syntax. So, to move to SQL
-we choosed to use Sequelize.
+with a phpmyadmin, but not with mongo-express and mongo syntax. We choosed to use
+ Sequelize as SQL ORM.
 
 * Final big modification was the factorisation of a lot of code to `ModelController`
-and `BaseModel`. We can do that now because we already made most of the expected features
+and `BaseModel`. We can do that now, because we already made most of the expected features
 on the API, so we know better how to merge code and avoid redoundancy errors.
 It was really hard in the precedent version to keep the permission code up to date
 between all spaces (controller actions and webscoket events).
