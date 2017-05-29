@@ -49,6 +49,7 @@ io.once('response-' + requestId, (data) => {
     console.log('HTTP statusMessage ', data.statusMessage); // "OK"
     console.log('HTTP headers ', data.headers); // Headers object
 })
+```
 
 Internally, all data is converted to JSON, but you shouldn't have to worry about that.
 
