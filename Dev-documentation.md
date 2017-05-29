@@ -27,15 +27,16 @@ team.can('permission')
 ```
 # Send a 200 response with the given data.
 res.ok();
-res.ok({data: 'data'});
+res.ok({data: 'data', data2: 'data2'});
 
-# Automatic error response. This method will guess what error to send according to exception type:
+# To send an error to the client, you just have to throw a special error. You can find erros in `/lib/Error.js`
+
 # * For NotFoundError: It will send an error 400
 # * For ForbiddenError: It will send an error 403
 # * For BadRequestError: It will send an error 400
 # * For ExpectedError: Custom error, see after
 # * For sequelize validation error: it will send a 400 with `_error.validation` containing an array of validation errors.
-# * For other js Error object: it will send an error 500 with "Unexpected error" message.
+# * For Error object: it will send an error 500 with "Unexpected error" message. For security reason, the client will not be able to get more informations, but their will be more informations in server log.
 
 const {NotFoundError, ForbiddenError} = require('../../lib/Errors');
 try {
