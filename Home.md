@@ -24,7 +24,7 @@ the project because it does a lot of things for us. Saddly the future of sails.j
 is not safe, it's already old in the world of js: No es6 classes, no promises,
 no arrow function. We can still uses thoses features in our code, but it create
 a code where some part work with callback and other with promises which ugly.
-With waterline, we had some problematic situations: We didn't manage to do a `(OR) AND (OR)`
+Same about waterline (ORM of sails.js) but we also had some tricky situations: We didn't manage to do a `(OR) AND (OR)`
 condition because it create a condition object like this `{or:, or:}`, but the
 secound `or` erase the first.
 
