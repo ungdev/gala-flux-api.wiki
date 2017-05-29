@@ -16,7 +16,7 @@ There is two documentations available for this project
 ## History of this version
 
 This documentation is about the `next` branch of `Flux2-server`. This version
-has been created after the first use of Flux2 (Gala 2017) in order to big changes
+has been created after the first use of Flux2 (Gala 2017) to dor to big changes
 and cleaning without worrying of breaking the (nearly) stable version.
 
 * Removing sails.js and waterline: Sails.js was really nice to save time in the beggining of
