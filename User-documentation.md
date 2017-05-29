@@ -1,6 +1,6 @@
 This document will try to help you to use the API with any client. Even if you
 don't want to work on the server, it's recommanded to have a local instance of
-the server because unexpected errors will not be sent to client for security
+the server because unexpected error logs will not be sent to client for security
 reason, but you can always read them from server log.
 
 HTTP protocol
