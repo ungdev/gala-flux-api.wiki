@@ -2,8 +2,7 @@ This is the documentation about **Flux2-server** project which is the server sid
 our internal communication system used for the Gala UTT.
 
 **Flux2-server** is a restful API that let client access and manipulate data.
-All endpoints can be used in
-both http or websocket, however with the websocket API, you can subscribe to
+All endpoints can be used with both http or websocket, however with the websocket API, you can subscribe to
 creation/modifications/deletion on a model and live update the client according
 to database update.
 
