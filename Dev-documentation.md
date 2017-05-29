@@ -6,7 +6,7 @@ Snippets
 -------------------------
 Here you can find some examples of code that we use a lot in this project. Praise the lord of copy-past.
 
-### Get informations about request and user
+#### Get informations about request and user
 
 ```
 # Get authenticated user or undefined
@@ -22,12 +22,13 @@ req.data
 team.can('permission')
 ```
 
-### Create response
+#### Create response
 
 ```
 # Send a 200 response with the given data.
 res.ok();
 res.ok({data: 'data', data2: 'data2'});
+```
 
 # To send an error to the client, you just have to throw a special error. You can find erros in `/lib/Error.js`
 
@@ -65,7 +66,7 @@ So if you want to use the Flux object, you just have to do :
 import Flux from './Flux';
 ```
 
-### Content of the object
+#### Content of the object
 
 * `Flux.config` : read configuration files (merged into one object according to the configuration part of this docummentation)
 * `Flux.configReload()` : Method to force Flux to reload configuration from files
@@ -173,7 +174,7 @@ Core middlewares : Thoses middlewares are automatically added, and should not be
 Controller's auto CRUD and models groups
 ---------------------------------------------
 
-### Generated actions
+#### Generated actions
 Each controllers associated with a model that inherit `Controller.js` will have thoses actions available :
 
 * `find(req,res)` : Return a list of associated items with a parameter `filters` which have to be compatible with sequelize where condition.
@@ -186,7 +187,7 @@ Each controllers associated with a model that inherit `Controller.js` will have 
 To make thoses actions available in the api, you have to create routes for them in `config/routes.js`.
 
 
-### Permissions for thoses actions
+#### Permissions for thoses actions
 By default, any user with `model/admin`, will have access to all generated actions,
 and `model/read`, will only be able to read. But if you want to tweak permissions,
 you will have to overload some methods in the model.
@@ -199,7 +200,7 @@ The idea behind this permission system, is that for each action type (read, crea
 user is associated to groups, and each item is also associated with group. If one of
 thoses groups match, then the user can do the action on this item.
 
-### Permissions example
+#### Permissions example
 
 We will take for exemple the `UserController` configuration for `read`. We want
 
