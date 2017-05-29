@@ -7,9 +7,9 @@ both http or websocket, however with the websocket API, you can subscribe to
 creation/modifications/deletion on a model and live update the client according
 to database update.
 
-## Documents
+## Documentations
 
-There is two documentations available
+There is two documentations available for this project
 
 * [User documentation](https://github.com/ungdev/flux2-server/wiki/User-documentation): Help to use the API from a client
 * [Dev documentation](https://github.com/ungdev/flux2-server/wiki/Dev-documentation): Help to code on this project
