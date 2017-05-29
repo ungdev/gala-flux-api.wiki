@@ -11,8 +11,8 @@ to database update.
 
 There is two documentations available for this project
 
-* [User documentation](https://github.com/ungdev/flux2-server/wiki/User-documentation): Help to use the API from a client
-* [Dev documentation](https://github.com/ungdev/flux2-server/wiki/Dev-documentation): Help to code on this project
+* [User documentation](https://github.com/ungdev/flux2-server/wiki/User-documentation): Use the API from a client
+* [Dev documentation](https://github.com/ungdev/flux2-server/wiki/Dev-documentation): Code on this project
 
 ## History of this version
 
