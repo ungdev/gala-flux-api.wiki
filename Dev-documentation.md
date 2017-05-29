@@ -2,9 +2,9 @@ This file document some parts of this project that are not easy to understand on
 Please keep it up to date if you modify the behaviour of something.
 
 
-Snippet for server code
+Snippets
 -------------------------
-Here is some examples of code that we use a lot in this project. Praise the lord of copy-past.
+Here you can find some examples of code that we use a lot in this project. Praise the lord of copy-past.
 
 ### Get informations about request and user
 
