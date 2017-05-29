@@ -22,7 +22,7 @@ req.data
 team.can('permission')
 ```
 
-#### Create response
+#### Create OK response
 
 ```
 # Send a 200 response with the given data.
@@ -30,27 +30,29 @@ res.ok();
 res.ok({data: 'data', data2: 'data2'});
 ```
 
-# To send an error to the client, you just have to throw a special error. You can find erros in `/lib/Error.js`
+#### Create Error response
 
-# * For NotFoundError: It will send an error 400
-# * For ForbiddenError: It will send an error 403
-# * For BadRequestError: It will send an error 400
-# * For ExpectedError: Custom error, see after
-# * For sequelize validation error: it will send a 400 with `_error.validation` containing an array of validation errors.
-# * For Error object: it will send an error 500 with "Unexpected error" message. For security reason, the client will not be able to get more informations, but their will be more informations in server log.
+To send an error to the client, you just have to throw a special error. You can find erros in `/lib/Error.js`
 
+* `NotFoundError` will send an error 400
+* `ForbiddenError` will send an error 403
+* `BadRequestError` will send an error 400
+* `ExpectedError`: Custom error, see after
+* sequelize validation error: it will send a 400 with `_error.validation` containing an array of validation errors.
+* Other Error thrown: it will send an error 500 with "Unexpected error" message. For security reason, the client will not be able to get more informations, but their will be more informations in server log.
+
+Example:
+
+```
 const {NotFoundError, ForbiddenError} = require('../../lib/Errors');
-try {
-    throw new NotFoundError('The element you want cannot be found');
-}
-catch (err) {
-    res.error(err)
-}
+throw new NotFoundError('The element you want cannot be found');
+```
 
-# To generate custom error without creating a new exception, there is Expected error
-# that you can generate with a Status code, StatusShortText, and full english technical message.
+To generate custom error without creating a new exception, there is Expected error
+that you can generate with a Status code, StatusShortText, and full english technical message.
+
+```
 throw new ExpectedError(401, 'IPNotFound', 'There is no User associated with this IP');
-
 ```
 
 The Flux object
