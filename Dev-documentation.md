@@ -73,12 +73,16 @@ import Flux from './Flux';
 * `Flux.config` : read configuration files (merged into one object according to the configuration part of this docummentation)
 * `Flux.configReload()` : Method to force Flux to reload configuration from files
 * `Flux.rootdir` : Contains the absolute path to the root directory of the projet, without `/` at the end.
-* `Flux.error` : Log in console in red, and append to production and development log
-* `Flux.warn` : Log in console in orange, and append to production and development log
-* `Flux.info` : Log in console in blue, and append to development log
-* `Flux.debug` : Log in console in green, and append to development log
+* `Flux.log.error` : Log in console in red, and append to production and development log
+* `Flux.log.warn` : Log in console in orange, and append to production and development log
+* `Flux.log.info` : Log in console in blue, and append to development log
+* `Flux.log.debug` : Log in console in green, and append to development log
 * `Flux.env` : Contains current environnement name (production, development, etc)
 * `Flux.controllers` : Loaded controllers
+* `Flux.io` : Socket.io object
+* `Flux.express` : Express object
+* `Flux.server` : HTTP server object
+* `Flux.sequelize` : Sequelize object
 * `Flux.[Model]` : You can access every loaded model. Example:
 
 ```
